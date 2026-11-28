@@ -85,11 +85,11 @@ zip, delete its folder.
 
 1. Download the one for your Mac (Apple menu > **About This Mac**: "Chip" says Apple M-something
    on Apple Silicon, "Processor" says Intel on an Intel Mac):
-   - Apple Silicon: `StuntDouble-<version>-macOS-AppleSilicon.dmg` (about 81 MB)
+   - Apple Silicon: `StuntDouble-<version>-macOS-AppleSilicon.dmg` (about 82 MB)
    - Intel: `StuntDouble-<version>-macOS-Intel.dmg` (about 89 MB)
 
-   A release with only `StuntDouble-<version>-macOS.dmg` is from before the Apple Silicon build:
-   that's the Intel one, which Apple Silicon Macs run too, through Rosetta.
+   In 4.226 and earlier, the Intel one is called `StuntDouble-<version>-macOS.dmg`. 4.223 to
+   4.225 have only that one, which Apple Silicon Macs run too, through Rosetta.
 2. Open it and drag **Stunt Double** onto **Applications**.
 3. Stunt Double isn't signed by Apple, so the first time, right-click it in Applications and
    choose **Open**, then **Open** again. If macOS only offers to move it to the Trash, open
