@@ -53,15 +53,14 @@ top of it:
 ## Install
 
 Download from the [latest release](https://github.com/arishapiro/StuntDouble/releases/latest):
-the installer or zip for Windows, the `.dmg` for macOS, or the AppImage for Linux. They all have
-the same program inside, with Python 3.14 and everything else it needs. Then open a scene from
-**Scripts > tutorials**.
+the installer or zip for Windows, a `.dmg` for macOS (one for Apple Silicon Macs, one for Intel
+Macs), or the AppImage for Linux. They all have the same program inside, with Python 3.14 and
+everything else it needs. Then open a scene from **Scripts > tutorials**.
 
 **Requirements:** a graphics card with OpenGL, and one of:
 
 - Windows 10 or 11, 64-bit
-- an Intel Mac with macOS 11 (Big Sur) or later. Apple Silicon Macs should run it through
-  Rosetta 2, though that hasn't been tested yet.
+- a Mac with macOS 11 (Big Sur) or later: Apple Silicon (M1 and later) or Intel
 - 64-bit Linux from 2022 or later (Ubuntu 22.04 or later, and similar)
 
 ### Windows
@@ -84,7 +83,13 @@ zip, delete its folder.
 
 ### macOS
 
-1. Download `StuntDouble-<version>-macOS.dmg` (about 89 MB).
+1. Download the one for your Mac (Apple menu > **About This Mac**: "Chip" says Apple M-something
+   on Apple Silicon, "Processor" says Intel on an Intel Mac):
+   - Apple Silicon: `StuntDouble-<version>-macOS-AppleSilicon.dmg` (about 81 MB)
+   - Intel: `StuntDouble-<version>-macOS-Intel.dmg` (about 89 MB)
+
+   A release with only `StuntDouble-<version>-macOS.dmg` is from before the Apple Silicon build:
+   that's the Intel one, which Apple Silicon Macs run too, through Rosetta.
 2. Open it and drag **Stunt Double** onto **Applications**.
 3. Stunt Double isn't signed by Apple, so the first time, right-click it in Applications and
    choose **Open**, then **Open** again. If macOS only offers to move it to the Trash, open
