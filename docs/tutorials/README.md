@@ -12,8 +12,11 @@ Markdown viewer) and as a PDF (to read offline or print).
 | 4 | [IK, Motion Capture and Rendering](tutorial-4-ik-motion-capture-and-rendering.md) | Keep an IK pose, play motion capture, render a video and its control passes | [PDF](tutorial-4-ik-motion-capture-and-rendering.pdf) |
 | 5 | [Paths and Actions](tutorial-5-paths-and-actions.md) | A learned robot walks an obstacle course: steer it with a path, script its actions on the timeline, kick a ball into a goal | [PDF](tutorial-5-paths-and-actions.pdf) |
 | 6 | [Robot Fight](tutorial-6-robot-fight.md) | Two robots walk up to each other and trade punches; choreograph the fight and stage a knockout | [PDF](tutorial-6-robot-fight.pdf) |
+| 7 | [Throwing Things at People](tutorial-7-throwing-things-at-people.md) | Throw light and heavy balls at robots from the keyboard; they try to knock them away, fall when hit and get up again; edit the throw | [PDF](tutorial-7-throwing-things-at-people.pdf) |
+| 8 | [Animated Until Hit](tutorial-8-animated-until-hit.md) | Throw as you walk, at robots that are animated until something hits them: physics takes over, they fall and get up, and are animated again | [PDF](tutorial-8-animated-until-hit.pdf) |
 
 The scenes they use are in the Scripts menu (`scripts/tutorials/`); the numbered tutorial
-scripts there (Tutorial_01 to Tutorial_49) are separate example scenes, explained at the top of
-each script. Tutorials 5 and 6 use two of them: Tutorial_47_Obstacle_Course and
-Tutorial_48_Robot_Fight.
+scripts there (Tutorial_01 to Tutorial_51) are separate example scenes, explained at the top of
+each script. Tutorials 5 to 8 use four of them: Tutorial_47_Obstacle_Course,
+Tutorial_48_Robot_Fight, Tutorial_50_Throwing_Things_At_People and
+Tutorial_51_Animated_Until_Hit.
